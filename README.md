@@ -11,17 +11,5 @@
   </a>
 </div>
 
-#### they/them
+#### she/her
 ## Tech QA Analyst at CD Projekt RED, C++ Game Developer, FOSS enthusiast
-
-🦀 My friends and I make games (mostly for Jams) as CrabsInGames. Don't hesitate to check us out at https://github.com/CrabsInGames/!
-
-✏️ Currently working on my own minimalist C++ game dev framework.
-
-
-## My Languages and stats
-[![My Skills](https://skillicons.dev/icons?i=cpp,cs,unity,unreal,py,lua,linux)](https://skillicons.dev)
-
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=BurgundyDev&show_icons=true&theme=dracula)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=BurgundyDev&layout=compact&theme=dracula)](https://github.com/anuraghazra/github-readme-stats)
