@@ -12,4 +12,4 @@
 </div>
 
 #### she/her
-## Tech QA Analyst at CD Projekt RED, C++ Game Developer, FOSS enthusiast
+## QA Engineer at CD Projekt RED, C++ Game Developer, FOSS enthusiast
